@@ -1,0 +1,26 @@
+{
+    "testbench": [
+        "testbench",
+        "iAVhC",
+        "module",
+        1
+    ],
+    "mem": [
+        "mem",
+        "FSbWZ",
+        "module",
+        2
+    ],
+    "pipeline": [
+        "pipeline",
+        "yGssz",
+        "module",
+        3
+    ],
+    "...MASTER...": [
+        "SIM",
+        "amcQw",
+        "module",
+        4
+    ]
+}

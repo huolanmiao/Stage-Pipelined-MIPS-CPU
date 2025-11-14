@@ -1,0 +1,37 @@
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Apr 10 09:04 2025
+@@
+@@
+@@                     0  Asserting System reset......
+@@
+@@                     0 : System STILL at reset, can't show anything
+@@
+@@
+@@                    50 : System STILL at reset, can't show anything
+@@
+@@
+@@                   100 : System STILL at reset, can't show anything
+@@
+@@
+@@                   150 : System STILL at reset, can't show anything
+@@
+@@                   185  Deasserting System reset......
+@@
+@@
+@@               4363670 : System halted
+@@
+@@@ System halted on HALT instruction
+@@@
+@@
+@@  87270 cycles / 12673 instrs = 6.885750 CPI
+@@
+@@  2618070.00 ns total time to execute
+@@
+
+$finish called from file "testbench/testbench.v", line 321.
+$finish at simulation time              4364670
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 436467000 ps
+CPU Time:      2.800 seconds;       Data structure size:   0.1Mb
+Thu Apr 10 09:04:26 2025

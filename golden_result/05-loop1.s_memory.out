@@ -1,0 +1,8 @@
+@@@ Unified Memory contents hex on left, decimal on right: 
+@@@
+@@@ mem[    0] = 47ff041f201f00ff : 5187869827483500799
+@@@ mem[    8] = 47ff041f40003520 : 5187869828018353440
+@@@ mem[   16] = 47ff041f47ff041f : 5187869828152493087
+@@@ mem[   24] = 00000555fc1ffffb : 5866860314619
+@@@
+@@@

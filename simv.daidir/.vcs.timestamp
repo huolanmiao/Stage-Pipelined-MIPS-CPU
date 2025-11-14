@@ -1,0 +1,115 @@
+0 
+40
++define+MEM_SIZE_IN_BYTES=65536
++v2k
++vc
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=testbench/pipe_print.c
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/libvirsim.so /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/liberrorinf.so /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/libsnpsmalloc.so /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=-ldl
+-Mupdate
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/include
+-Mxllcflags=
+-full64
+-gen_obj
+-line
+-o simv
+-picarchive
+/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/bin/vcs1
+simv
+sys_defs.vh
+testbench/testbench.v
+testbench/mem.v
+verilog/pipeline.v
+verilog/regfile.v
+verilog/icache.v
+verilog/if_stage.v
+verilog/id_stage.v
+verilog/ex_stage.v
+verilog/mem_stage.v
+verilog/wb_stage.v
+verilog/cachemem.v
+50
+which_declare=declare -f
+XDG_SESSION_ID=6
+XDG_RUNTIME_DIR=/run/user/1000
+XDG_DATA_DIRS=/home/almalinux/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+VSCODE_IPC_HOOK_CLI=/run/user/1000/vscode-ipc-9907a389-ae3a-414d-afe3-825366451013.sock
+VSCODE_GIT_IPC_HANDLE=/run/user/1000/vscode-git-e4384a9b38.sock
+VSCODE_GIT_ASKPASS_NODE=/home/almalinux/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/node
+VSCODE_GIT_ASKPASS_MAIN=/home/almalinux/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VMR_MODE_FLAG=64
+VERDI_HOME=/opt/eda/Synopsys/verdi/R-2020.12-SP1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH_OVERRIDE=linux
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64
+TERM_PROGRAM_VERSION=1.105.1
+TERM_PROGRAM=vscode
+SSL_CERT_FILE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
+SSL_CERT_DIR=/etc/pki/tls/certs
+SSH_CONNECTION=10.129.209.231 53761 10.129.240.211 22
+SSH_CLIENT=10.129.209.231 53761 22
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SPYGLASS_HOME=/opt/eda/Synopsys/spyglass/Q-2020.03-SP2-3/SPYGLASS_HOME
+SPYGLASS_DC_PATH=/opt/eda/Synopsys/syn/R-2020.09-SP4
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+SCL_HOME=/opt/eda/Synopsys/scl/2021.03
+PT_HOME=/opt/eda/Synopsys/prime/R-2020.09-SP4
+OVA_UUM=0
+MFLAGS=
+MAKE_TERMOUT=/dev/pts/3
+MAKE_TERMERR=/dev/pts/3
+MAKELEVEL=1
+MAKEFLAGS=
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+HISTCONTROL=ignoredups
+GIT_ASKPASS=/home/almalinux/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/extensions/git/dist/askpass.sh
+FM_HOME=/opt/eda/Synopsys/fm/R-2020.09
+DVE_HOME=/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7
+DC_HOME=/opt/eda/Synopsys/syn/R-2020.09-SP4
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+COLORTERM=truecolor
+BASH_FUNC_which%%=() {  ( alias;_ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@_}
+0
+12
+1763021082 verilog/cachemem.v
+1763091347 verilog/wb_stage.v
+1763091734 verilog/mem_stage.v
+1763088011 verilog/ex_stage.v
+1763087793 verilog/id_stage.v
+1763084664 verilog/if_stage.v
+1763021082 verilog/icache.v
+1763021082 verilog/regfile.v
+1763090741 verilog/pipeline.v
+1763021082 testbench/mem.v
+1763021082 testbench/testbench.v
+1763021081 sys_defs.vh
+5
+1763021082 testbench/pipe_print.c
+1627355985 /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/libvirsim.so
+1627355695 /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/liberrorinf.so
+1627355657 /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/libsnpsmalloc.so
+1627355692 /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/libvfs.so
+1763091819 simv.daidir
+-1 partitionlib
